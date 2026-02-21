@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Geekverse</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ===== ABERTURA ÉPICA ===== -->
+<div id="splash" class="splash" aria-hidden="false">
+  <div class="splash-inner">
+    <img src="logo.png" class="splash-logo" alt="Geekverse">
+    <div class="splash-sub">Toque / clique para iniciar</div>
+  </div>
+</div>
+
+<!-- ===== CONTEÚDO ===== -->
+<div class="container" id="app" aria-hidden="true">
+
+  <div class="header">
+    <img src="logo.png" class="logo-topo" alt="Geekverse">
+    <h1>As Casas da Geek Verse</h1>
+  </div>
+
+  <div class="houses">
+
+    <div class="house kosmos">
+      <button class="house-btn" type="button"> KOSMOS</button>
+      <div class="house-desc">
+        Kosmos não é apenas uma casa. É um ponto de partida.
+        Aqui se reúnem os visionários, aqueles que enxergam possibilidades onde outros veem limites.
+        Especialistas nos segredos do espaço, embaixadores interplanetários, exploradores do infinito.
+        Se seu imaginário vibra com o som de motores interestelares…
+        Se seus olhos brilham ao falar de tecnologia, inovação e mundos além das estrelas.
+      </div>
+    </div>
+
+    <div class="house chimera">
+      <button class="house-btn" type="button"> CHIMERA</button>
+      <div class="house-desc">
+        Nem tudo o que é real pode ser explicado. E nem tudo o que é impossível deve ser temido.
+        Em Chimera habitam dragões que não pedem permissão para voar.
+        Metamorfos que dominam a arte de se reinventar. Elfos de sabedoria ancestral.
+        Titãs que carregam a força dos mundos antigos.
+        Aqui vivem aqueles que não cabem no comum.
+        Mitologias ecoam em cada canto. Bestas lendárias guardam segredos milenares.
+        Magias sussurram entre dados lançados e histórias contadas.
+      </div>
+    </div>
+
+    <div class="house alchemia">
+      <button class="house-btn" type="button"> ALCHEMIA</button>
+      <div class="house-desc">
+        Na Alchemia, nada permanece igual.
+        Aqui, cada membro domina a arte ancestral da transmutação,
+        não apenas de metais, mas de ideias, estratégias e destinos.
+        Conhecimento não é guardado… é trocado.
+        Descobertas não são acumuladas… são compartilhadas.
+        Cada conversa é um ritual.
+        Cada partida, um laboratório.
+        Cada aliança, uma fórmula para a transformação.
+      </div>
+    </div>
+
+    <div class="house machivea">
+      <button class="house-btn" type="button"> MACHIVEA</button>
+      <div class="house-desc">
+        Em Machivea, o tempo não é linha. É ferramenta.
+        Aqui vivem os que desmontam relógios para entender o universo.
+        Os que enxergam robôs como companheiros,
+        máquinas como extensão da mente e do corpo,
+        e o futuro como algo hackeável.
+        Viagens no tempo? Apenas mais um recurso estratégico.
+        Ciberpunk nas veias, faísca nos olhos,
+        ideias que misturam engrenagens, neon e invenções mirabolantes.
+      </div>
+    </div>
+
+  </div>
+
+  <h2 class="quiz-title">Descubra sua Casa</h2>
+
+  <div id="quiz"></div>
+
+  <button id="submitBtn" type="button" class="submit-btn">Descobrir minha casa</button>
+
+  <div id="result" class="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
